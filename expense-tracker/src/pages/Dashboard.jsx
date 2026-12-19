@@ -1,5 +1,5 @@
 import { Wallet, TrendingUp, TrendingDown, Calendar } from 'lucide-react'
-import SummaryCard from '../components/SummaryCard'
+import SummaryCard from '../components/Summarycard'
 
 function Dashboard() {
   return (
